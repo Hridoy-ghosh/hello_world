@@ -1,0 +1,21 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+*.out
+*.class
+
+# Debug files
+*.pdb
+*.ilk
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temp files
+*.log
+*.tmp
